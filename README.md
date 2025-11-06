@@ -3,7 +3,7 @@ Este projeto serve como prática para publicação de uma aplicação **Laravel 
 
 1. Clone este repositório:
    ```bash
-   git clone https://github/com/seu-usuario/laravel-landing-page.git
+   git clone https://github.com/joseeverton/docker-exemple.git
     cd laravel-landing-page
     ```
 2. Configure as variáveis de ambiente no arquivo `.env` conforme necessário.
